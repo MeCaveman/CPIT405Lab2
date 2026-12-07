@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" width="180" height="180">
+  <rect x="8" y="8" width="164" height="164" rx="16" fill="#e34f26"/>
+  <g fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M61 47 38 70 61 93M119 47l23 23-23 23M99 39 81 101"/>
+  </g>
+  <text x="90" y="143" fill="#fff" font-size="28" font-family="Arial,sans-serif" text-anchor="middle" font-weight="bold">HTML</text>
+</svg>
